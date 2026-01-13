@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: echo-tva-server
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server_tva.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: FLASK_ENV
+        value: production
+
+  - type: web
+    name: echo-habilitations-server
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server_habilitations.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: FLASK_ENV
+        value: production
+

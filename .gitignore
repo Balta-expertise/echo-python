@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.log
+output/
+debug/
+.DS_Store
+*.swp
+*.swo
+*~
+
